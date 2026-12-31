@@ -1,0 +1,5 @@
+trees 10  depth 5   validation AUC 0.8415
+trees 10  depth 10  validation AUC 0.8230
+trees 50  depth 5   validation AUC 0.8412
+trees 50  depth 10  validation AUC 0.8351
+Best: 10 trees, depth 5, test AUC 0.8485

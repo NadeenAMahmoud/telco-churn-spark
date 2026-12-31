@@ -1,0 +1,5 @@
+Train rows: 5690, test rows: 1342
+Always No            accuracy 0.7362
+Decision Tree        accuracy 0.7891  F1 0.7788  AUC 0.8045
+Random Forest        accuracy 0.7996  F1 0.7813  AUC 0.8531
+Logistic Regression  accuracy 0.8040  F1 0.7980  AUC 0.8559
